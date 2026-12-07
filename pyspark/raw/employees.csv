@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,email,department,salary,hire_date
+1001,James,Smith,james.smith@company.com,Engineering,85000,2021-03-15
+1002,Mary,Johnson,mary.johnson@company.com,Engineering,92000,2020-07-01
+1003,Robert,Williams,robert.williams@company.com,Sales,65000,2022-01-10
+1004,Patricia,Brown,patricia.brown@company.com,Sales,61000,2022-05-20
+1005,Michael,Jones,michael.jones@company.com,HR,58000,2019-11-03
+1006,Linda,Garcia,linda.garcia@company.com,HR,60000,2023-02-14
+1007,David,Miller,david.miller@company.com,Finance,75000,2021-09-08
+1008,Sarah,Davis,sarah.davis@company.com,Finance,78000,2020-04-22
+1009,James,Rodriguez,james.rodriguez@company.com,Engineering,89000,2023-06-30
+1010,Karen,Martinez,karen.martinez@company.com,Marketing,67000,2022-10-17
